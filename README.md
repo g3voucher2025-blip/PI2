@@ -1,6 +1,37 @@
-# Sistema de Gestão Hospitalar
+# 🏥 Sistema de Gestão Hospitalar
 
-Sistema completo de gestão hospitalar desenvolvido em Laravel 10.
+Sistema completo de gestão hospitalar desenvolvido em Laravel 10 com todas as funcionalidades necessárias para administração de um hospital.
+
+## ⚡ Início Rápido
+
+### Windows
+```cmd
+install.bat
+setup-database.bat
+php artisan serve
+```
+
+### Linux/Mac
+```bash
+chmod +x install.sh setup-database.sh
+./install.sh
+./setup-database.sh
+php artisan serve
+```
+
+### Docker (Mais Fácil!)
+```bash
+docker-start.bat  # Windows
+./docker-start.sh # Linux/Mac
+```
+
+**Acesse:** http://localhost:8000
+- Email: `admin@hospital.com`
+- Senha: `password`
+
+📖 **Guias completos:** 
+- [Início Rápido](QUICK_START.md)
+- [Instalação Detalhada](README_INSTALACAO.md)
 
 ## Funcionalidades
 
